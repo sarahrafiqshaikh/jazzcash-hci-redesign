@@ -1,58 +1,66 @@
 # Optimizing JazzCash: User Experience and Interface Redesign
 
-## Overview
-
 An academic Human-Computer Interaction (HCI) project conducted at the University of Karachi, focused on improving the usability, accessibility, and user experience of the JazzCash mobile application through research-driven interface redesign.
 
-## Project Objectives
+## Project Overview
 
-- Identify user pain points through survey-based research.
-- Improve navigation and accessibility.
-- Develop an intuitive and interactive interface.
-- Evaluate the redesigned prototype through user feedback.
+This project investigates usability challenges faced by JazzCash users and proposes an improved mobile interface informed by user research, design thinking, interactive prototyping, and usability evaluation.
 
 ## Research and Design Methodology
 
-- User surveys and requirements analysis
+- User surveys and requirements gathering
+- Identification of user pain points
 - Competitor analysis
 - User personas
-- Design thinking
+- Design thinking and ideation
 - Wireframing and interactive prototyping
 - Task-based usability evaluation
 - Heuristic evaluation using Nielsen's usability principles
 
 ## Key Design Improvements
 
-- Streamlined navigation and visual hierarchy
+- Streamlined navigation and dashboard organization
 - Improved accessibility of payment requests and transaction history
-- Simplified authentication and transaction workflows
-- Enhanced visual feedback and micro-interactions
-- Accessible layouts and touch-friendly interface elements
+- Simplified registration and authentication workflows
+- Enhanced visual hierarchy and interaction feedback
+- Customizable font sizes and light/dark interface modes
+- Improved access to frequently used financial services
+
+## Evaluation
+
+The redesigned prototype was evaluated through task-based interaction and structured user feedback to assess usability, navigation efficiency, accessibility, and user satisfaction.
+
+The evaluation identified improvements in feature discoverability and interface interaction, along with opportunities for further refinement.
 
 ## Tools and Methods
 
 - Figma
 - Google Forms
 - UI/UX Design
-- Human-Computer Interaction
+- Design Thinking
 - Usability Testing
+- Heuristic Evaluation
+
+## Interactive Prototype
+
+[View Figma Design](https://www.figma.com/design/nFjnl8jG7ZREoHL3iMH5AU/HCI-Project-Jazzcash)
+
+## Project Demonstration
+
+[Watch Demo Video](demo/project-demo.mp4)
 
 ## Project Documentation
 
-- [Project Report](documentation/HCI-Project-Report.pdf)
-- [Project Presentation](documentation/HCI-Project-Presentation.pdf)
-
-## Prototype and Demo
-
-- [Interactive Figma Prototype](INSERT_FIGMA_LINK)
-- [Project Demo Video](INSERT_VIDEO_LINK)
+- [Project Report](documentation/project-report.pdf)
+- [Project Presentation](documentation/project-presentation.pdf)
 
 ## Academic Information
 
-- University: University of Karachi (DCS-UBIT)
-- Course: Human-Computer Interaction (BSCS-636)
-- Supervisor: Sir Asim Ali
-- Project Type: Undergraduate Academic Group Project
+- **University:** University of Karachi (DCS-UBIT)
+- **Program:** Bachelor of Science in Computer Science
+- **Course:** Human-Computer Interaction (BSCS-636)
+- **Supervisor:** Sir Asim Ali
+- **Project Type:** Undergraduate Academic Group Project
 
 ## Contributors
 
@@ -63,4 +71,4 @@ An academic Human-Computer Interaction (HCI) project conducted at the University
 
 ## Disclaimer
 
-This is an independent academic redesign concept for educational purposes. It is not affiliated with or endorsed by JazzCash.
+This project is an independent academic redesign concept developed for educational purposes and is not affiliated with or endorsed by JazzCash.
